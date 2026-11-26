@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Layanan Mandiri - Perpustakaan UNIKOM</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="">
+            <h1 class="">Perpustakaan UNIKOM</h1>
+            <p class="">Portal Layanan Mandiri Peminjaman dan Pengembalian Buku</p>
+        </header>
+
+        <main class="">
+            <section class="">
+                <h2 class="">Buku yang Sedang Dipinjam (Status Aktif)</h2>
+                <p class="">Daftar transaksi peminjaman buku terkini oleh Anggota</p>
+
+                <table class="">
+                    <thead class="">
+                        <tr class="">
+                            <th class="">Kode Transaksi</th>
+                            <th class="">NIM Mahasiswa</th>
+                            <th class="">Judul Buku</th>
+                            <th class="">Tanggal Pinjam</th>
+                            <th class="">Batas Pengembalian</th>
+                            <th class="">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody class="">
+                        <tr class="">
+                            <td class="">TRX-1001</td>
+                            <td class="">10126905</td>
+                            <td class="">Learn HTML Fundamental</td>
+                            <td class="">10 Oktober 2026</td>
+                            <td class="">15 Oktober 2026</td>
+                            <td class="">Terlambat</td>
+                        </tr>
+                        <tr class="">
+                            <td class="">TRX-1002</td>
+                            <td class="">10126905</td>
+                            <td class="">Learn HTML Fundamental</td>
+                            <td class="">10 Oktober 2026</td>
+                            <td class="">15 Oktober 2026</td>
+                            <td class="">Terlambat</td>
+                        </tr>
+                        <tr class="">
+                            <td class="">TRX-1003</td>
+                            <td class="">10126905</td>
+                            <td class="">Learn HTML Fundamental</td>
+                            <td class="">10 Oktober 2026</td>
+                            <td class="">15 Oktober 2026</td>
+                            <td class="">Terlambat</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="">
+                <h2 class="">Formulir Pengajuan Perpanjangan / Reservasi Buku</h2>
+                <p class="">Silakan isi formulir di bawah ini untuk memperpanjang tenggat waktu</p>
+
+                <form action="#" class="" method="post">
+                    <div class="">
+                        <label for="nim_mahasiswa" class="">NIM Mahasiswa</label>
+                        <input type="text" name="nim_mahasiswa" id="nim_mahasiswa" class="" placeholder="10126905">
+                    </div>
+
+                    <div class="">
+                        <label for="nama_lengkap" class="">Nama Lengkap</label>
+                        <input type="text" class="" name="nama_lengkap" id="nama_lengkap"
+                            placeholder="Ahmad Sani Jabarulloh">
+                    </div>
+
+                    <div class="">
+                        <label for="kode_transaksi" class="">Kode Transaksi / Kode Buku</label>
+                        <input type="" name="kode_transaksi" class="" id="kode_transaksi" placeholder="TRX-1001">
+                    </div>
+
+                    <div class="">
+                        <label for="jenis_layanan" class="">Jenis Pengajuan</label>
+                        <select name="jenis_layanan" id="jenis_layanan" class="">
+                            <option value="perpanjang" class="">Perpanjang Masa Pinjam (7 Hari)</option>
+                            <option value="reservasi" class="">Reservasi / Booking Buku</option>
+                            <option value="lapor_hilang" class="">Lapor Buku Hilang / Rusak</option>
+                        </select>
+                    </div>
+
+                    <div class="">
+                        <label for="tanggal_pengajuan" class="">Tanggal Pengajuan</label>
+                        <input type="date" class="" id="tanggal_pengajuan" name="tanggal_pengajuan" required>
+                    </div>
+
+                    <div class="">
+                        <label for="alasan" class="">Alasan / Catatan Tambahan</label>
+                        <textarea name="alasan" id="alasan" class="" rows="4" cols="40"
+                            placeholder="Keterangan"></textarea>
+                    </div>
+
+                    <div class="">
+                        <button type="submit" class="">Kirim</button>
+                        <button class="" type="reset">Reset</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+
+        <footer class="">
+            <hr class="">
+            <p class=""><small>&copy; 2026 Unit Pelayanan Perpustakaan UNIKOM</small></p>
+        </footer>
+    </div>
+</body>
+
+</html>

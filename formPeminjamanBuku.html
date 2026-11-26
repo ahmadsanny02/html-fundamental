@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perpustakaan UNIKOM</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        button {
+            background-color: #008fd7;
+            color: white;
+            border-radius: 10px;
+            padding: 1em;
+            border: none;
+            display: flex;
+            width: 100%;
+            justify-content: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2 class="">Form Peminjaman Buku</h2>
+        <form action="" method="post" class="">
+            <div class="form-group">
+                <label for="nama" class="">Nama</label>
+                <input type="text" name="nama" id="nama" placeholder="Masukkan nama Anda" class="">
+            </div>
+
+            <div class="form-group">
+                <label for="buku" class="">Judul Buku</label>
+                <select name="buku" id="buku" class="">
+                    <option value="pemrograman web" class="">Dasar Pemrograman Web</option>
+                    <option value="algoritma" class="">Algoritma dan Pemrograman</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="tanggal_peminjaman" class="">Tanggal Peminjaman</label>
+                <input type="date" name="tanggal_peminjaman" id="tanggal_peminjaman" class="">
+            </div>
+
+            <div class="form-group" style="text-align: left; margin-top: 15px;">
+                <button type="submit" class="btn btn-submit">Submit</button>
+            </div>
+        </form>
+
+        <h2 class="">Daftar Koleksi Buku Perpustakaan</h2>
+        <table class="">
+            <thead>
+                <tr>
+                    <th style="width: 50px;">No</th>
+                    <th style="width: 300px;">Judul Buku</th>
+                    <th style="width: 200px;">Penulis</th>
+                    <th style="width: 150px;">Kategori</th>
+                    <th style="width: 100px;">Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="width: 50px;">1</td>
+                    <td style="width: 300px;">Dasar Pemrograman Web</td>
+                    <td style="width: 200px;">John Doe</td>
+                    <td style="width: 150px;">Informatika</td>
+                    <td style="width: 100px;">Tersedia</td>
+                </tr>
+                <tr>
+                    <td style="width: 50px;">2</td>
+                    <td style="width: 300px;">Algoritma dan Pemrograman</td>
+                    <td style="width: 200px;">Jane Smith</td>
+                    <td style="width: 150px;">Informatika</td>
+                    <td style="width: 100px;">Dipinjam</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+
+</html>

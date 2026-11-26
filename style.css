@@ -1,0 +1,50 @@
+/* 1. Reset & Layout Dasar (Box Model + Typography) */
+* {
+    box-sizing: border-box;
+    /* Ukuran elemen konsisten */
+    font-family: sans-serif;
+    /* Jenis font global */
+}
+
+/* 2. Container Halaman */
+.container {
+    max-width: 1000px;
+    margin: 20px auto;
+    /* Tengah-tengah layar */
+    padding: 20px;
+    background: #ffffff;
+}
+
+h1,
+h2 {
+    color: #008fd7;
+}
+
+/* 3. Styling Input & Tombol Form */
+input,
+select {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* 4. Styling Tabel Data */
+table,
+thead,
+tbody,
+tr,
+th,
+td {
+    border-collapse: collapse;
+    padding: 8px;
+    text-align: left;
+    background-color: #008fd7;
+    color: white;
+    border-radius: 10px;
+}
+
+table{
+    width: 100%;
+}
